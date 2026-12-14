@@ -49,6 +49,12 @@ internal sealed class FakeGrt(string caption, string file) : IGrtHost
         TabError is { } e ? Task.FromException<(long, string, string)>(e) : Task.FromResult((1L, caption, file));
 
     public Task LoadFileAsync(string path) { Opened.Add(path); return Task.CompletedTask; }
+
+    public bool? Dark { get; set; }
+    public Exception? LookError { get; set; }
+    public Task<bool?> IsDarkAsync() => LookError is { } e ? Task.FromException<bool?>(e) : Task.FromResult(Dark);
+    public event Action? LookChanged;
+    public void PickPreset(bool? dark) { Dark = dark; LookChanged?.Invoke(); }
 }
 
 /// <summary>A temp folder holding a load with a propellant charge, deleted afterwards.</summary>

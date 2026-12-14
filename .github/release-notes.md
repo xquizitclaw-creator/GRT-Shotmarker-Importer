@@ -4,6 +4,14 @@
 
 ## What's new
 
+### 0.2.1
+
+The import window is dark when GRT (or GRTMultiPlatform) shows a dark colour preset, and changes with
+it while it is open. Opened on its own, it follows the computer's light or dark setting. The target
+picture keeps its white paper.
+
+Imported shot group tabs start with Darken image at 0%, so the target is not greyed.
+
 ### 0.2.0
 
 Window rebuilt in Avalonia; runs on macOS. The import window is the same — open an export, tick
