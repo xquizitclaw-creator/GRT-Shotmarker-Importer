@@ -1,9 +1,15 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="ShotMarker.Plugin.App"
-             RequestedThemeVariant="Light">
+             RequestedThemeVariant="Default">
   <Application.Styles>
-    <FluentTheme />
+    <!-- Dark uses GRTMultiPlatform's own dark greys, so the window looks like a part of it. -->
+    <FluentTheme>
+      <FluentTheme.Palettes>
+        <ColorPaletteResources x:Key="Dark" RegionColor="#1e2229" Accent="#2f6fb0"
+                               AltHigh="#1e2229" ChromeLow="#232830" ChromeMediumLow="#2b313a" ChromeMedium="#2b313a" />
+      </FluentTheme.Palettes>
+    </FluentTheme>
     <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml" />
   </Application.Styles>
 </Application>

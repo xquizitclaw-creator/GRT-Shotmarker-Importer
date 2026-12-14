@@ -4,7 +4,7 @@
   <plugin
     name           = "ShotMarker Import"
     id             = "com.grt.plugin.shotmarker"
-    version        = "0.2.0"
+    version        = "0.2.1"
     provider       = "community"
     description    = "Imports ShotMarker electronic-target exports (.tar and .csv). Each shooting string becomes a shot-group tab with the target face drawn to scale and every hit placed on it, plus a measurement of the shot velocities and a note carrying ShotMarker's own group statistics."
     launch-windows = "GRT_ShotMarker.exe"
@@ -19,6 +19,7 @@
     <registerevent>
       <event name="TabSwitch" enabled="false" />
       <event name="WindowClosed" enabled="false" />
+      <event name="ColorPresetChange" enabled="true" />
     </registerevent>
 
     <menu autoenable="true" icon="media/icons/icn_shotmarker_16x16.png" icon_colorize="false">
