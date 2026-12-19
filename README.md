@@ -10,7 +10,7 @@ deviation and extreme spread.
 ## Install
 
 1. Download a zip from
-   [Releases](https://github.com/xquizitclaw-creator/GRT-Shotmarker-Importer/releases/latest).
+   [Releases](https://github.com/XquiziT-Arms/GRT-Shotmarker-Importer/releases/latest).
 2. Unzip it, and put the `ShotMarker` folder inside GRT's `plugins` folder.
 3. Restart GRT. A **ShotMarker** button appears on the toolbar.
 
